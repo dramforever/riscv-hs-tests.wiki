@@ -2,6 +2,6 @@
 
 Check out documentation for:
 
-- [Test framework](Test_framework)
-- [Test cases](Test_cases)
-  - [Tests in QEMU](Tests_in_QEMU)
+- [Test framework](Test-framework)
+- [Test cases](Test-cases)
+  - [Tests in QEMU](Tests-in-QEMU)
