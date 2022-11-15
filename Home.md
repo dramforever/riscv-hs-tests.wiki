@@ -2,6 +2,7 @@
 
 Check out documentation for:
 
+- [Source Doxygen documentation](https://dramforever.github.io/riscv-hs-tests/files.html)
 - [Test framework](Test-framework)
 - [Test cases](Test-cases)
   - [Tests in QEMU](Tests-in-QEMU)
